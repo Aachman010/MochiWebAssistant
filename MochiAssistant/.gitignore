@@ -1,0 +1,24 @@
+# Environment variables (NEVER push API keys)
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+vnev/
+.venv/
+env/
+
+# Local saved chat history
+chats/
+*.json
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
